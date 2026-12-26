@@ -19,7 +19,7 @@ circle{animation:m 9s cubic-bezier(.6,0,.2,1) infinite}
 <g class="s" font-size="19">
 <text class="s r r1" x="44" y="228">Pricing and margin analysis</text>
 <text class="s r r2" x="44" y="228">Python, pandas and Seaborn</text>
-<text class="s r r3" x="44" y="228">Google Sheets dashboards</text>
+<text class="s r r3" x="44" y="228">Demand and seasonality trends</text>
 </g>
 <circle class="b" cx="532" cy="236" r="7" style="--x:199px;--y:-57px"/>
 <circle class="b" cx="532" cy="218" r="7" style="--x:206px;--y:-67px"/>
