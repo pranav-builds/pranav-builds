@@ -40,15 +40,15 @@ I took a real retail business from raw records to a working strategy.
 
 ### 🎬 [Netflix catalogue analysis](https://github.com/pranav-builds/Netflix_EDA_Project)
 **How did Netflix build its catalogue?** I explored 8,800+ titles and found that about 70% are movies, new additions peaked in 2019, and India is the second-largest source of titles.
-`Python` `pandas` `Seaborn` `Matplotlib`
+<br>`Python` `pandas` `Seaborn` `Matplotlib`
 
 ### 📄 [Resume parser](https://github.com/pranav-builds/Resume-Parser-Tool)
 **Can a folder of resumes become one clean table?** This tool reads PDF resumes, picks out names, contact details and skills, and saves everything to a single Excel sheet.
-`Python` `pdfplumber` `regex` `pandas`
+<br>`Python` `pdfplumber` `regex` `pandas`
 
 ### 💰 [Expense tracker](https://github.com/pranav-builds/Expense_Tracker)
 **Where does the money go each month?** A simple command-line app to record spending and see it by category and month.
-`Python` `CSV`
+<br>`Python` `CSV`
 
 # 🧰 Toolkit
 
@@ -66,7 +66,7 @@ I took a real retail business from raw records to a working strategy.
 </p>
 
 **Statistics:** hypothesis testing, ANOVA, regression, exploratory analysis
-**Business:** pricing and margins, profit and loss, budget variance, cost estimation
+<br>**Business:** pricing and margins, profit and loss, budget variance, cost estimation
 
 # 🎓 Education and leadership
 
