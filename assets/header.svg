@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 290" role="img" aria-label="Pranav. I turn messy data into business decisions. Scattered dots settle into a bar chart.">
+<style>
+text{font-family:Georgia,'Times New Roman',serif;fill:#f6ecd6}
+.s{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+circle{animation:m 9s cubic-bezier(.6,0,.2,1) infinite}
+.a{fill:#ffb52e}.b{fill:#4cc3aa;animation-delay:.25s}
+@keyframes m{0%,14%,100%{transform:translate(var(--x),var(--y));opacity:.55}42%,86%{transform:none;opacity:1}}
+.r{opacity:0;fill:#ffb52e;animation:r 9s infinite}
+.r2{animation-delay:3s}.r3{animation-delay:6s}
+@keyframes r{0%{opacity:0;transform:translateY(8px)}5%,29%{opacity:1;transform:none}34%,100%{opacity:0;transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){circle,.r{animation:none}.r1{opacity:1}}
+</style>
+<rect width="840" height="290" rx="16" fill="#13203f"/>
+<path d="M0 72H840M0 108H840M0 144H840M0 180H840M0 216H840" stroke="#22335e"/>
+<path d="M516 254H780" stroke="#f6ecd6" stroke-width="2"/>
+<text x="44" y="102" font-size="64" font-weight="700">Pranav</text>
+<text x="44" y="148" font-size="25">I turn messy data</text>
+<text x="44" y="180" font-size="25">into business decisions.</text>
+<g class="s" font-size="19">
+<text class="s r r1" x="44" y="228">Pricing and margin analysis</text>
+<text class="s r r2" x="44" y="228">Python, pandas and Seaborn</text>
+<text class="s r r3" x="44" y="228">Google Sheets dashboards</text>
+</g>
+<circle class="b" cx="532" cy="236" r="7" style="--x:199px;--y:-57px"/>
+<circle class="b" cx="532" cy="218" r="7" style="--x:206px;--y:-67px"/>
+<circle class="b" cx="570" cy="236" r="7" style="--x:190px;--y:-50px"/>
+<circle class="b" cx="570" cy="218" r="7" style="--x:27px;--y:-135px"/>
+<circle class="b" cx="570" cy="200" r="7" style="--x:192px;--y:-43px"/>
+<circle class="b" cx="608" cy="236" r="7" style="--x:-13px;--y:-176px"/>
+<circle class="b" cx="608" cy="218" r="7" style="--x:120px;--y:-105px"/>
+<circle class="b" cx="608" cy="200" r="7" style="--x:-36px;--y:-141px"/>
+<circle class="b" cx="608" cy="182" r="7" style="--x:167px;--y:61px"/>
+<circle class="b" cx="608" cy="164" r="7" style="--x:-87px;--y:24px"/>
+<circle class="a" cx="646" cy="236" r="7" style="--x:56px;--y:-85px"/>
+<circle class="a" cx="646" cy="218" r="7" style="--x:-66px;--y:-23px"/>
+<circle class="a" cx="646" cy="200" r="7" style="--x:-139px;--y:48px"/>
+<circle class="a" cx="646" cy="182" r="7" style="--x:124px;--y:-130px"/>
+<circle class="a" cx="646" cy="164" r="7" style="--x:-116px;--y:-119px"/>
+<circle class="a" cx="646" cy="146" r="7" style="--x:-49px;--y:-49px"/>
+<circle class="a" cx="646" cy="128" r="7" style="--x:-131px;--y:107px"/>
+<circle class="a" cx="646" cy="110" r="7" style="--x:91px;--y:9px"/>
+<circle class="a" cx="646" cy="92" r="7" style="--x:79px;--y:95px"/>
+<circle class="a" cx="684" cy="236" r="7" style="--x:-84px;--y:-68px"/>
+<circle class="a" cx="684" cy="218" r="7" style="--x:-65px;--y:-19px"/>
+<circle class="a" cx="684" cy="200" r="7" style="--x:-34px;--y:-37px"/>
+<circle class="a" cx="684" cy="182" r="7" style="--x:-182px;--y:23px"/>
+<circle class="a" cx="684" cy="164" r="7" style="--x:-141px;--y:-11px"/>
+<circle class="a" cx="684" cy="146" r="7" style="--x:-42px;--y:-6px"/>
+<circle class="a" cx="684" cy="128" r="7" style="--x:98px;--y:-71px"/>
+<circle class="a" cx="684" cy="110" r="7" style="--x:-54px;--y:6px"/>
+<circle class="a" cx="684" cy="92" r="7" style="--x:-67px;--y:75px"/>
+<circle class="a" cx="684" cy="74" r="7" style="--x:-37px;--y:-31px"/>
+<circle class="b" cx="722" cy="236" r="7" style="--x:-187px;--y:-56px"/>
+<circle class="b" cx="722" cy="218" r="7" style="--x:-167px;--y:-80px"/>
+<circle class="b" cx="722" cy="200" r="7" style="--x:-167px;--y:-90px"/>
+<circle class="b" cx="722" cy="182" r="7" style="--x:-25px;--y:-129px"/>
+<circle class="b" cx="722" cy="164" r="7" style="--x:-214px;--y:47px"/>
+<circle class="b" cx="722" cy="146" r="7" style="--x:-222px;--y:-56px"/>
+<circle class="b" cx="760" cy="236" r="7" style="--x:-153px;--y:-187px"/>
+<circle class="b" cx="760" cy="218" r="7" style="--x:-20px;--y:-86px"/>
+<circle class="b" cx="760" cy="200" r="7" style="--x:-57px;--y:-57px"/>
+<circle class="b" cx="760" cy="182" r="7" style="--x:-223px;--y:-2px"/>
+</svg>
