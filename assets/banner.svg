@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 460" role="img" aria-label="Pranav, Data Science student at IIT Madras. Scattered data gathers into a chart and reveals a demand peak.">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1330"/><stop offset="1" stop-color="#1b1546"/></linearGradient>
+<linearGradient id="g" x2="0" y2="1"><stop stop-color="#5ff0d0"/><stop offset="1" stop-color="#1d8f8a"/></linearGradient>
+<linearGradient id="o" x2="0" y2="1"><stop stop-color="#ffd166"/><stop offset="1" stop-color="#ff7a45"/></linearGradient>
+<linearGradient id="n" gradientUnits="userSpaceOnUse" x1="0" x2="420" spreadMethod="reflect"><stop stop-color="#fff"/><stop offset=".5" stop-color="#ffd166"/><stop offset="1" stop-color="#5ff0d0"/><animateTransform attributeName="gradientTransform" type="translate" from="0" to="840" dur="8s" repeatCount="indefinite"/></linearGradient>
+<radialGradient id="p"><stop stop-color="#7a5cff" stop-opacity=".55"/><stop offset="1" stop-color="#7a5cff" stop-opacity="0"/></radialGradient>
+<radialGradient id="q"><stop stop-color="#12c2a9" stop-opacity=".4"/><stop offset="1" stop-color="#12c2a9" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="840" height="460" rx="20"/></clipPath>
+</defs>
+<style>
+text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#fff}
+circle,.b,.l,.k,.t{animation:12s infinite both}
+circle{fill:#9be8ff;animation-name:d;animation-timing-function:cubic-bezier(.7,0,.2,1)}
+@keyframes d{0%{transform:translate(var(--x),var(--y));opacity:0}5%{opacity:.9}14%{transform:translate(calc(var(--x)*.9),calc(var(--y)*.92));opacity:.9}32%{transform:none;opacity:1}40%,100%{transform:none;opacity:0}}
+.b{transform-box:fill-box;transform-origin:50% 100%;animation-name:b}
+@keyframes b{0%,31%{transform:scaleY(0);opacity:1}40%{transform:scaleY(1.07)}43%,93%{transform:none;opacity:1}98%,100%{transform:none;opacity:0}}
+.l{fill:none;stroke:#fff;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;animation-name:l}
+@keyframes l{0%,45%{stroke-dashoffset:1;opacity:1}60%,93%{stroke-dashoffset:0;opacity:1}98%,100%{stroke-dashoffset:0;opacity:0}}
+.k{transform-box:fill-box;transform-origin:50% 100%;animation-name:k}
+@keyframes k{0%,58%{transform:scale(0)}62%{transform:scale(1.15)}65%,93%{transform:none;opacity:1}98%,100%{transform:none;opacity:0}}
+.t{clip-path:inset(-10px 100% -10px 0);animation-name:t;animation-timing-function:steps(24)}
+@keyframes t{0%{clip-path:inset(-10px 100% -10px 0)}13%,28%{clip-path:inset(-10px 0 -10px 0)}32%,100%{clip-path:inset(-10px 100% -10px 0)}}
+.f{animation:f 11s ease-in-out infinite alternate}
+@keyframes f{to{transform:translate(90px,50px)}}
+.m{animation:m 24s linear infinite}
+@keyframes m{to{transform:translateX(-1080px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}circle{opacity:0}.t1{clip-path:none}}
+</style>
+<g clip-path="url(#c)">
+<rect width="840" height="460" fill="url(#bg)"/>
+<ellipse class="f" cx="620" cy="120" rx="330" ry="250" fill="url(#p)"/>
+<ellipse class="f" cx="90" cy="380" rx="330" ry="220" fill="url(#q)" style="animation-direction:alternate-reverse"/>
+<text x="44" y="92" font-size="25" font-weight="600">Hi, I'm</text>
+<text x="38" y="186" font-size="104" font-weight="800" letter-spacing="-3" style="fill:url(#n)">Pranav</text>
+<text x="44" y="238" font-size="27" font-weight="700">Data Science student</text>
+<text x="44" y="272" font-size="27" font-weight="700" style="fill:#ffd166">at IIT Madras</text>
+<g font-size="24"><text class="t t1" x="44" y="330">I find what data is hiding</text><text class="t" x="44" y="330" style="animation-delay:4s">I turn numbers into action</text><text class="t" x="44" y="330" style="animation-delay:8s">I explain it in plain words</text></g>
+<path d="M484 342H792" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+<g font-size="19" opacity=".8" text-anchor="middle"><text x="506" y="368">J</text><text x="550" y="368">F</text><text x="594" y="368">M</text><text x="638" y="368">A</text><text x="682" y="368">M</text><text x="726" y="368">J</text><text x="770" y="368">J</text></g>
+<circle cx="506" cy="330" r="6" style="--x:282px;--y:-160px"/>
+<circle cx="506" cy="307" r="6" style="--x:147px;--y:4px"/>
+<circle cx="506" cy="284" r="6" style="--x:-22px;--y:-6px"/>
+<circle cx="506" cy="261" r="6" style="--x:91px;--y:-195px"/>
+<circle cx="506" cy="238" r="6" style="--x:44px;--y:-141px"/>
+<circle cx="550" cy="330" r="6" style="--x:110px;--y:-50px"/>
+<circle cx="550" cy="307" r="6" style="--x:46px;--y:-73px"/>
+<circle cx="550" cy="284" r="6" style="--x:198px;--y:-192px"/>
+<circle cx="550" cy="261" r="6" style="--x:213px;--y:-94px"/>
+<circle cx="550" cy="238" r="6" style="--x:-74px;--y:-88px"/>
+<circle cx="594" cy="330" r="6" style="--x:84px;--y:-147px"/>
+<circle cx="594" cy="307" r="6" style="--x:-31px;--y:-68px"/>
+<circle cx="594" cy="284" r="6" style="--x:-43px;--y:-208px"/>
+<circle cx="594" cy="261" r="6" style="--x:-53px;--y:6px"/>
+<circle cx="594" cy="238" r="6" style="--x:-60px;--y:-131px"/>
+<circle cx="594" cy="215" r="6" style="--x:-124px;--y:-173px"/>
+<circle cx="594" cy="192" r="6" style="--x:-17px;--y:-42px"/>
+<circle cx="594" cy="169" r="6" style="--x:-40px;--y:-44px"/>
+<circle cx="638" cy="330" r="6" style="--x:-20px;--y:-130px"/>
+<circle cx="638" cy="307" r="6" style="--x:-67px;--y:9px"/>
+<circle cx="638" cy="284" r="6" style="--x:152px;--y:-140px"/>
+<circle cx="638" cy="261" r="6" style="--x:-75px;--y:-121px"/>
+<circle cx="638" cy="238" r="6" style="--x:28px;--y:-46px"/>
+<circle cx="638" cy="215" r="6" style="--x:-157px;--y:9px"/>
+<circle cx="638" cy="192" r="6" style="--x:44px;--y:-68px"/>
+<circle cx="638" cy="169" r="6" style="--x:-94px;--y:6px"/>
+<circle cx="638" cy="146" r="6" style="--x:-135px;--y:63px"/>
+<circle cx="638" cy="123" r="6" style="--x:-14px;--y:225px"/>
+<circle cx="682" cy="330" r="6" style="--x:88px;--y:-289px"/>
+<circle cx="682" cy="307" r="6" style="--x:93px;--y:-94px"/>
+<circle cx="682" cy="284" r="6" style="--x:-179px;--y:-86px"/>
+<circle cx="682" cy="261" r="6" style="--x:-31px;--y:-65px"/>
+<circle cx="682" cy="238" r="6" style="--x:34px;--y:-37px"/>
+<circle cx="726" cy="330" r="6" style="--x:-162px;--y:-44px"/>
+<circle cx="726" cy="307" r="6" style="--x:-15px;--y:-177px"/>
+<circle cx="726" cy="284" r="6" style="--x:-227px;--y:-113px"/>
+<circle cx="726" cy="261" r="6" style="--x:-245px;--y:-38px"/>
+<circle cx="726" cy="238" r="6" style="--x:-50px;--y:-189px"/>
+<circle cx="770" cy="330" r="6" style="--x:-19px;--y:-76px"/>
+<circle cx="770" cy="307" r="6" style="--x:-113px;--y:-75px"/>
+<circle cx="770" cy="284" r="6" style="--x:-4px;--y:-240px"/>
+<circle cx="770" cy="261" r="6" style="--x:-69px;--y:-198px"/>
+<circle cx="770" cy="238" r="6" style="--x:-208px;--y:-98px"/>
+<circle cx="770" cy="215" r="6" style="--x:-240px;--y:-50px"/>
+<circle cx="770" cy="192" r="6" style="--x:-64px;--y:24px"/>
+<rect class="b" x="491" y="229" width="30" height="113" rx="5" fill="url(#g)"/>
+<rect class="b" x="535" y="227" width="30" height="115" rx="5" fill="url(#g)" style="animation-delay:.09s"/>
+<rect class="b" x="579" y="154" width="30" height="188" rx="5" fill="url(#o)" style="animation-delay:.18s"/>
+<rect class="b" x="623" y="117" width="30" height="225" rx="5" fill="url(#o)" style="animation-delay:.27s"/>
+<rect class="b" x="667" y="227" width="30" height="115" rx="5" fill="url(#g)" style="animation-delay:.36s"/>
+<rect class="b" x="711" y="230" width="30" height="112" rx="5" fill="url(#g)" style="animation-delay:.45s"/>
+<rect class="b" x="755" y="191" width="30" height="151" rx="5" fill="url(#g)" style="animation-delay:.54s"/>
+<polyline class="l" pathLength="1" points="506,213 550,211 594,138 638,101 682,211 726,214 770,175"/>
+<g class="k"><rect x="554" y="38" width="168" height="50" rx="12" fill="#fff"/><path d="M628 86h20l-10 13z" fill="#fff"/><text x="638" y="72" text-anchor="middle" font-size="25" font-weight="800" style="fill:#0b1330">+55% peak</text></g>
+<rect y="396" width="840" height="64" fill="#fff" fill-opacity=".08"/>
+<g class="m" font-size="24" font-weight="600"><text x="24" y="436" textLength="1080">SQL&#160;&#160;•&#160;&#160;Python&#160;&#160;•&#160;&#160;Power BI&#160;&#160;•&#160;&#160;Excel&#160;&#160;•&#160;&#160;pandas&#160;&#160;•&#160;&#160;NumPy&#160;&#160;•&#160;&#160;Statistics&#160;&#160;•&#160;&#160;Dashboards&#160;&#160;•&#160;&#160;</text><text x="1104" y="436" textLength="1080">SQL&#160;&#160;•&#160;&#160;Python&#160;&#160;•&#160;&#160;Power BI&#160;&#160;•&#160;&#160;Excel&#160;&#160;•&#160;&#160;pandas&#160;&#160;•&#160;&#160;NumPy&#160;&#160;•&#160;&#160;Statistics&#160;&#160;•&#160;&#160;Dashboards&#160;&#160;•&#160;&#160;</text></g>
+</g>
+</svg>
