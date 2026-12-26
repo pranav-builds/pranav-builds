@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" role="img" aria-label="Products under a 15 percent margin made 39.4 percent of sales but only 26.5 percent of profit.">
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#f6ecd6}
+.t{font-family:Georgia,'Times New Roman',serif}
+.g{transform-origin:44px 0;animation:g 7s cubic-bezier(.2,.8,.2,1) infinite}
+.h{animation-delay:.3s}
+@keyframes g{0%{transform:scaleX(0)}22%,94%{transform:none}100%{transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){.g{animation:none}}
+</style>
+<rect width="840" height="300" rx="16" fill="#13203f"/>
+<text class="t" x="44" y="56" font-size="27" font-weight="700">The best sellers were earning the least</text>
+<text x="44" y="84" font-size="17" opacity=".8">Products with a margin under 15%, as a share of the whole shop</text>
+<rect x="44" y="108" width="610" height="38" rx="5" fill="#22335e"/>
+<rect class="g" x="44" y="108" width="240" height="38" rx="5" fill="#4cc3aa"/>
+<text x="672" y="135" font-size="20"><tspan font-weight="700">39.4%</tspan> sales</text>
+<rect x="44" y="158" width="610" height="38" rx="5" fill="#22335e"/>
+<rect class="g h" x="44" y="158" width="162" height="38" rx="5" fill="#ffb52e"/>
+<text x="672" y="185" font-size="20"><tspan font-weight="700">26.5%</tspan> profit</text>
+<path d="M44 220H796" stroke="#3a4d80"/>
+<g class="t" font-size="27" font-weight="700"><text class="t" x="44" y="258">3,989</text><text class="t" x="250" y="258">109</text><text class="t" x="420" y="258">₹2.95 lakh</text><text class="t" x="640" y="258">5 of 7</text></g>
+<g font-size="15" opacity=".8"><text x="44" y="280">sales lines digitised</text><text x="250" y="280">products</text><text x="420" y="280">revenue analysed</text><text x="640" y="280">ideas fully agreed</text></g>
+</svg>
